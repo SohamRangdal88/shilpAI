@@ -10,7 +10,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-blue?logo=typescript)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-*<Author Name(s)> · <Institution / Organisation> · *
+
 
 </div>
 
