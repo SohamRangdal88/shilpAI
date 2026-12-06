@@ -10,7 +10,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-blue?logo=typescript)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-*<Author Name(s)> · <Institution / Organisation> · December 2026*
+*<Author Name(s)> · <Institution / Organisation> · *
 
 </div>
 
@@ -991,6 +991,6 @@ Push to GitHub → import into Vercel → add environment variables → deploy. 
 
 **Shilp AI** · Made with ❤️ for India's artisans
 
-© 2026 <Author Name> · MIT License
+2025 <Author Name> ·
 
 </div>
